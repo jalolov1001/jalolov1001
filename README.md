@@ -6,7 +6,7 @@ I build and operate web products, from database design and APIs to user interfac
 
 ## Featured project · Yozamiz.uz
 
-[Yozamiz.uz](https://yozamiz.uz) is an AI-assisted platform for creating formatted academic documents and presentations. Since its public launch on October 1, 2026, it has served **1,100+ users** and handled **1,000+ orders**.
+[Yozamiz.uz](https://yozamiz.uz) is an AI-assisted platform for creating formatted academic documents and presentations. Since its public launch on October 1, 2026, it has served **1,300+ users** and handled **1,000+ orders**.
 
 - Built the service across a website, Telegram bot, and Telegram Mini App.
 - Integrated online payments and set up customer support with automated replies and human follow-up.
